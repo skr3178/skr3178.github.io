@@ -62,6 +62,17 @@
           </tbody></table>
           <div class="project-grid">
 
+    <div class="project-card">
+      <div class="project-card-img-wrap">
+        <video class='card-media' data-src='images/opt/bitvla_kv260.mp4' poster='images/opt/bitvla_kv260.webp' aria-label="BitVLA on the KV260" loop muted playsinline preload="none" disablepictureinpicture></video>
+      </div>
+      <div class="project-card-body">
+        <a href="/bitvla-kv260/"><span class="papertitle">BitVLA on an FPGA: a robot foundation model on the KV260</span></a>
+        <br><a href="/bitvla-kv260/">60-second demo video</a>
+        <p>A ternary (1.58-bit) vision-language-action model, BitVLA, running end to end on an AMD Kria KV260. The board's output is byte-identical to the PC model, and the FPGA integer arithmetic succeeds in <b>488 of 500</b> LIBERO-Spatial episodes, against 483 for the original float model. On the board, one 8-action chunk takes 15.24 s and 96 J, down from 139.6 s in 12 days.</p>
+      </div>
+    </div>
+
     {% comment %}Shown only while the AlpaSim post is published (or when serving with --unpublished).{% endcomment %}
     {% assign alpasim_post = site.posts | where_exp: "p", "p.url contains 'alpasim-challenge'" | first %}
     {% if alpasim_post %}

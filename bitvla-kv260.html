@@ -1,0 +1,18 @@
+---
+layout: default
+title: "BitVLA on an FPGA: 60-second demo"
+permalink: /bitvla-kv260/
+---
+<div style="padding:2.5%">
+  <h2 style="margin-bottom:4px">BitVLA on an FPGA: 60-second demo</h2>
+  <p style="margin-top:0">A ternary (1.58-bit) vision-language-action model running end to end on an AMD Kria KV260.</p>
+  <video src="{{ site.baseurl }}/assets/videos/bitvla-kv260-60s.mp4" poster="{{ site.baseurl }}/images/opt/bitvla_kv260.webp"
+         controls playsinline preload="metadata" style="width:100%;border-radius:6px;background:#111"></video>
+  <p><a href="{{ site.baseurl }}/assets/videos/bitvla-kv260-60s.mp4" download>Download the video (MP4, 2.3 MB)</a></p>
+  <ul>
+    <li><b>Live board run</b> (real time): one 8-action chunk on the KV260 with the board's power sensor on every line. The action output is byte-identical to the PC model.</li>
+    <li><b>Task success</b> on LIBERO-Spatial (500 simulated episodes): 488 for the FPGA integer arithmetic, against 483 for the original float model.</li>
+    <li><b>Speed on the board:</b> from 139.6 s to 15.24 s per chunk in 12 days; 96 J per chunk.</li>
+    <li><b>Limits today:</b> not yet real time; simulation only, with no physical robot in the loop.</li>
+  </ul>
+</div>
