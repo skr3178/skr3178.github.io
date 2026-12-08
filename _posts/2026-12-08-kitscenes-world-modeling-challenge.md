@@ -16,7 +16,7 @@ No model was trained. All local work ran on one 24 GB GPU, and cloud runs (H200 
 </figure>
 
 <figure class="post-video">
-  <video src="/assets/posts/kitscenes-world-modeling/architecture.mp4" poster="/assets/posts/kitscenes-world-modeling/architecture.webp" controls muted loop playsinline preload="metadata"></video>
+  <video src="/assets/posts/kitscenes-world-modeling/architecture.mp4" poster="/assets/posts/kitscenes-world-modeling/architecture.webp" autoplay muted loop playsinline disablepictureinpicture preload="auto" aria-label="Animation of the pipeline: one planned path drives every camera"></video>
   <figcaption>The pipeline in 20 seconds: one planned path drives every camera.</figcaption>
 </figure>
 
@@ -86,28 +86,12 @@ Values from the final board of 5 December 2026. Ranking is by PQ first, so #1's 
   <a href="/assets/posts/kitscenes-world-modeling/lucifer_ai_kitscenes_report.pdf" download>Download PDF</a>
 </p>
 
-## Slides
-
-The eight slides behind the method video, in their fuller version with our notes on next steps and limits.
-
-<div class="pdf-embed">
-  <object data="/assets/posts/kitscenes-world-modeling/lucifer_ai_kitscenes_slides.pdf#view=FitH" type="application/pdf" aria-label="Lucifer AI KITScenes slides (PDF)">
-    <p>Your browser can't show the PDF here. <a href="/assets/posts/kitscenes-world-modeling/lucifer_ai_kitscenes_slides.pdf">Open the slides (PDF, 8 slides)</a>.</p>
-  </object>
-</div>
-<p class="pdf-actions">
-  <a href="/assets/posts/kitscenes-world-modeling/lucifer_ai_kitscenes_slides.pdf" target="_blank" rel="noopener">Open in a new tab</a>
-  &middot;
-  <a href="/assets/posts/kitscenes-world-modeling/lucifer_ai_kitscenes_slides.pdf" download>Download PDF</a>
-</p>
-
 Thanks to the KIT-MRT team for the KITScenes LongTail dataset and the challenge.
 
 ## Links
 
 - [Method video (MP4, 3 min 43 s)](/assets/posts/kitscenes-world-modeling/lucifer_ai_kitscenes_method_video.mp4)
 - [Technical report (PDF)](/assets/posts/kitscenes-world-modeling/lucifer_ai_kitscenes_report.pdf)
-- [Slides (PDF)](/assets/posts/kitscenes-world-modeling/lucifer_ai_kitscenes_slides.pdf)
 - [Code on GitHub](https://github.com/skr3178/kitscenes-longtail-world-model)
 - [Submission and videos on Hugging Face](https://huggingface.co/datasets/sangramrout/kitscenes-longtail-lf020) (all 2,400 submitted clips, trajectories and per-clip choices)
 - [Challenge page and leaderboard](https://huggingface.co/spaces/KIT-MRT/KITScenes-LongTail-Challenge)
