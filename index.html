@@ -1,5 +1,5 @@
 ---
-# Front matter enables Liquid on this page (used by the AlpaSim card below).
+# Front matter enables Liquid on this page (used by the KITScenes and AlpaSim cards below).
 ---
 <!DOCTYPE HTML>
 <html lang="en">
@@ -11,7 +11,7 @@
     <meta name="author" content="skr3178">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=5">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=6">
     <style>
       #dark-mode-toggle::after { content: '\263E'; }
       body.dark-mode #dark-mode-toggle::after { content: '\2600'; }
@@ -61,6 +61,20 @@
             </tr>
           </tbody></table>
           <div class="project-grid">
+
+    {% assign kitscenes_post = site.posts | where_exp: "p", "p.url contains 'kitscenes-world-modeling'" | first %}
+    {% if kitscenes_post %}
+    <div class="project-card">
+      <div class="project-card-img-wrap">
+        <video class='card-media' data-src='images/opt/kitscenes.mp4' poster='images/opt/kitscenes.webp' aria-label="KITScenes LongTail: all six cameras of a predicted intersection scene" loop muted playsinline preload="none" disablepictureinpicture></video>
+      </div>
+      <div class="project-card-body">
+        <a href="{{ kitscenes_post.url }}"><span class="papertitle">KITScenes LongTail World Modeling Challenge: 1st place (Team Lucifer AI)</span></a>
+        <br><a href="{{ kitscenes_post.url }}">Blog post</a> &nbsp;|&nbsp; <a href="{{ kitscenes_post.url }}#method-video">Video</a> &nbsp;|&nbsp; <a href="/assets/posts/kitscenes-world-modeling/lucifer_ai_kitscenes_report.pdf">Technical report</a> &nbsp;|&nbsp; <a href="/assets/posts/kitscenes-world-modeling/lucifer_ai_kitscenes_slides.pdf">Slides</a> &nbsp;|&nbsp; <a href="https://github.com/skr3178/kitscenes-longtail-world-model">GitHub</a> &nbsp;|&nbsp; <a href="https://huggingface.co/datasets/sangramrout/kitscenes-longtail-lf020">HuggingFace</a> &nbsp;|&nbsp; <a href="https://huggingface.co/spaces/KIT-MRT/KITScenes-LongTail-Challenge">Challenge</a>
+        <p><b>First place of 55 entries</b> in the KITScenes LongTail World Modeling Challenge (World Models in Physical AI workshop, NeurIPS 2026): predict the next 5 s of video on all six cameras of 400 rare driving scenes, plus the ego path. No model is trained. A rule-based planner predicts the path; Wan2.2 with camera control generates the front camera along it, and the other five cameras are warped from the last frame along the same path. A local copy of the rater and an optical-flow motion check pick one variant per clip: clear the quality bar, then keep the one that moves. The final entry reached PQ 100.00 in all seven categories, EMC 0.97 and the top tie-break (4.645) of the nine teams at PQ 100.</p>
+      </div>
+    </div>
+    {% endif %}
 
     <div class="project-card">
       <div class="project-card-img-wrap">

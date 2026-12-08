@@ -232,6 +232,28 @@ span.highlight {
   margin-top: 8px;
 }
 
+.post-content figure.post-video {
+  margin: 16px 0 24px;
+}
+
+.post-content figure.post-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  background: #111;
+}
+
+.post-content figure.post-video figcaption {
+  font-size: 14px;
+  color: #666;
+  margin-top: 6px;
+}
+
+body.dark-mode .post-content figure.post-video figcaption {
+  color: #aaa;
+}
+
 .post-content blockquote {
   border-left: 3px solid #1772d0;
   margin-left: 0;
