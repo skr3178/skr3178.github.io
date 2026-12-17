@@ -62,6 +62,17 @@
           </tbody></table>
           <div class="project-grid">
 
+    <div class="project-card">
+      <div class="project-card-img-wrap">
+        <img class='card-media' src='images/opt/halo-competition.webp' alt="Halo Competition submissions page: three post-training entries by @skr3178 with their key results, band-gap MAE 0.784 to 0.262, mean daily savings -2.44% to 26.8%, author naming accuracy 5.6% to 61.1%" loading="lazy" decoding="async">
+      </div>
+      <div class="project-card-body">
+        <a href="https://whitecircle.com/halo/competition/submissions"><span class="papertitle">Halo Competition 2026: three post-trained models</span></a>
+        <br><a href="https://whitecircle.com/halo/competition/submissions">All submissions</a> (search "skr3178") &nbsp;|&nbsp; Writeups: <a href="https://huggingface.co/spaces/sangramrout/buildops-nemotron-writeup">Building operations</a>, <a href="https://huggingface.co/spaces/sangramrout/gpt-oss-20b-bandgap-writeup">Band gaps</a>, <a href="https://huggingface.co/spaces/sangramrout/ministral3-name-that-llm-writeup">Name That LLM</a> &nbsp;|&nbsp; <a href="https://huggingface.co/sangramrout">HuggingFace</a>
+        <p>Three entries to White Circle's Halo Competition (Dec 2026, 1,539 submissions from 694 teams), each post-training an open model with the Halo framework and scored on test data held out before training. <b>Building operations</b> (Nemotron 3 Nano 4B, <a href="https://github.com/skr3178/halo/tree/work/competition/buildops">code</a>): writes a building's daily heating and cooling plan from a text description and the weather forecast. In the official Smart Buildings simulator it saves <b>26.8%</b> against the default plan (untrained: −2.4%) with no unsafe day in 193, while NVIDIA's 120B and 550B Nemotrons, given the same prompt, saved 10–14% and made a room unsafe on about one day in six. <b>Band gaps</b> (gpt-oss-20b, <a href="https://github.com/skr3178/halo/tree/ft-gpt-oss-matbench/competition/matbench_bandgap">code</a>): predicts a compound's measured band gap from its formula and computed DFT values; the Matbench error falls from 0.784 to <b>0.262 eV</b>. <b>Name That LLM</b> (Ministral 3 8B, <a href="https://github.com/skr3178/halo/tree/ft-mistral-name-that-llm/competition/name_that_llm">code</a>): names which of 18 frontier models wrote a passage, <b>61.1%</b> correct on prompts never seen in training (untrained: 5.6%, the level of chance). Results are pending.</p>
+      </div>
+    </div>
+
     {% assign kitscenes_post = site.posts | where_exp: "p", "p.url contains 'kitscenes-world-modeling'" | first %}
     {% if kitscenes_post %}
     <div class="project-card">
